@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "wesi_afk_client",
+  "version": "${version}",
+  "name": "WESI AFK CLIENT",
+  "description": "Transparent AFK session tracking, player status and configurable HUD for Minecraft 1.21.11.",
+  "authors": ["WESI"],
+  "contact": {
+    "sources": "https://github.com/almet09-arch/Afk-client-"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.wesi.afk.WesiAfkClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
